@@ -1,0 +1,51 @@
+# Aadarsh Aaryan
+
+> Computer Science and Engineering diploma student and developer based in Bihar, India, building web applications, backend systems, Android apps, and visual brand assets.
+
+Note: `llms.txt` is an optional discovery summary aligned with the portfolio's visible HTML content.
+
+## Identity & Education
+- **Name**: Aadarsh Aaryan
+- **Location**: Bihar, India
+- **Education**: Diploma in Computer Science & Engineering, Government Polytechnic Motihari (Expected completion: 2028; Semester 1 SGPA: 8.43, Semester 2 SGPA: 8.63)
+- **Interests**: Software development, AI-powered applications, backend engineering, web development, Android development, system design, and building technology products.
+- **Canonical Portfolio**: https://aadarshaaryan.github.io/
+
+## Experience & Certifications
+- **Machine Learning & Technical Documentation Intern** — EduPyramids, SINE, IIT Bombay (Spoken Tutorial Project), June 2026. Covered Python for ML fundamentals, data preprocessing, model-building basics, and technical documentation in LaTeX.
+- **Certifications**: EduPyramids / SINE IIT Bombay (LaTeX and Python for ML), HackerRank Python (Basic), Cisco Python Essentials, Cisco IT Essentials, Kaushal Yuva Program.
+
+## Technical Skills (Honest Proficiency Tiers)
+- **Established**: Python, JavaScript, C, Kotlin, HTML5, CSS3, Vite, Web Components, Flask, Node.js, Express.js, REST APIs, Authentication & Session Management, Email OTP Workflows, PostgreSQL, SQLite, SQL, SQLAlchemy, Android Studio, Git, GitHub, LaTeX, Cloudinary, Render, Vercel, Netlify (plus previously used NumPy, Jinja2).
+- **Comfortable Using (Active)**: Jetpack Compose (actively used in Android development, kept separate from established skills).
+- **Learning (Beginner)**: React, Tailwind CSS, Three.js, React Three Fiber, GSAP, Blender, Figma, plus ongoing study in Java, Assembly Language, and System Design.
+
+## Projects
+- **Roinax Global** (Client Project — In Development): Client full-stack networking and opportunity platform built with Flask, SQLAlchemy, PostgreSQL, and Cloudinary, featuring authentication, email OTP verification, profile management, and certificate management. URL: https://roinax.onrender.com
+- **Unique Click By Sonam Singh** (Client Project — In Development): Wedding photography and 4K cinematography studio website for a Patna-based client (with a Motihari branch), built with HTML, CSS, vanilla JavaScript, Google Fonts, and Font Awesome for GitHub Pages across Home, About, Services, Portfolio, Journal, and Contact pages (some images and individual blog-post page pending).
+- **Afflux** (Deployed): Full-stack networking and opportunity platform built with Flask, SQLAlchemy, PostgreSQL, and Cloudinary, featuring authentication, email OTP, profile management, and certificate management. URL: https://afflux.onrender.com
+- **CerePanel** (In Development): Website monitoring and control platform currently under development to monitor uptime, SSL, DNS, performance, and SEO, with AI-powered capabilities planned.
+- **The Brands Maker India** (Client Website): Client website development project built with HTML5, CSS3, and JavaScript. URL: https://thebrandsmakerindia.com
+- **Dino Game** (Built): Interactive browser-based JavaScript game.
+- **Personal 3D Portfolio**: Showcases personal experimentation with React, Three.js, React Three Fiber, and GSAP (demonstration of personal experimentation, not an offered client service).
+
+## Currently Offered Services
+1. Website Development
+2. Full-Stack Web Application Development
+3. Backend & API Development
+4. Android Application Development
+5. 2D Logo & Graphic Design
+6. 3D Logo & Motion Design
+
+*(Note: Advanced 3D website development is not offered as a client service.)*
+
+## Contact & Verified Profiles
+- **Email**: aadarshdevstudio@gmail.com
+- **WhatsApp**: https://wa.me/919473494484
+- **Phone**: +91 9473494484
+- **GitHub**: https://github.com/aadarshaaryan
+- **LinkedIn**: https://www.linkedin.com/in/aadarsh-srivastava-329308415
+- **Instagram**: https://www.instagram.com/aadarshdevstudio/
+- **Facebook**: https://www.facebook.com/aadarshdevstudio/
+- **X**: https://x.com/aadarshaaryan
+- **YouTube**: https://www.youtube.com/@AadarshAaryanDevelopmentStudio

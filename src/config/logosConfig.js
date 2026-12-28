@@ -13,7 +13,7 @@ export const LOGO_SHOWCASE = [
       'Metallic chrome 3D logo animation rendered with dark studio lighting and controlled motion.',
     tools: 'Blender · 3D Motion Design',
     mediaSrc: '/logos/logo2.mp4',
-    posterSrc: '',
+    posterSrc: 'logos/logo2-banner.png',
     alt: 'CerePanel metallic chrome 3D logo reveal animation',
   },
   {

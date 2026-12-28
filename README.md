@@ -227,11 +227,12 @@ The repository also includes ready-to-use configuration files for static hosts t
 - **Email:** [aadarshdevstudio@gmail.com](mailto:aadarshdevstudio@gmail.com)
 - **Instagram:** [https://www.instagram.com/aadarshdevstudio/](https://www.instagram.com/aadarshdevstudio/)
 - **Facebook:** [https://www.facebook.com/aadarshdevstudio/](https://www.facebook.com/aadarshdevstudio/)
-- **LinkedIn:** [https://www.linkedin.com/in/aadarsh-srivastava-329308415](https://www.linkedin.com/in/aadarsh-srivastava-329308415)
+- **LinkedIn:** [https://www.linkedin.com/in/aadarsh-aaryan-329308415](https://www.linkedin.com/in/aadarsh-aaryan-329308415)
 - **GitHub:** [https://github.com/aadarshaaryan](https://github.com/aadarshaaryan)
 - **X:** [https://x.com/aadarshaaryan](https://x.com/aadarshaaryan)
 - **Youtube:** [https://www.youtube.com/@CodeWithAadarshAaryan](https://www.youtube.com/@CodeWithAadarshAaryan)
 - **Fiverr:** [https://www.fiverr.com/aadarshaaryan](https://www.fiverr.com/aadarshaaryan)
+- **Telegram:** [https://t.me/Aadarsh_Aaryan](https://t.me/Aadarsh_Aaryan)
 
 ## License & Copyright
 

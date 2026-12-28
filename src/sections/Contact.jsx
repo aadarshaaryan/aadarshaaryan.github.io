@@ -82,6 +82,13 @@ function SocialIcon({ id, className = '' }) {
           <circle cx="15" cy="9.2" r="0.6" fill="currentColor" stroke="none" />
         </svg>
       )
+    case 'telegram':
+      return (
+        <svg {...props}>
+          <path d="M21.5 3.5L2.5 10.8l7.2 2.4 2.4 7.3 9.4-17z" />
+          <path d="M9.7 13.2L17.5 7.5" />
+        </svg>
+      )
     default:
       return <ExternalLink size={15} className={className} />
   }

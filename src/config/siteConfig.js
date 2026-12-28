@@ -40,8 +40,8 @@ export const CONTACT_CONFIG = {
     {
       id: 'linkedin',
       name: 'LinkedIn',
-      handle: 'aadarsh-srivastava-329308415',
-      href: 'https://www.linkedin.com/in/aadarsh-srivastava-329308415',
+      handle: 'aadarsh-aaryan-329308415',
+      href: 'https://www.linkedin.com/in/aadarsh-aaryan-329308415',
     },
     {
       id: 'github',
@@ -66,6 +66,12 @@ export const CONTACT_CONFIG = {
       name: 'Fiverr',
       handle: 'aadarshaaryan',
       href: 'https://www.fiverr.com/aadarshaaryan',
+    },
+    {
+      id: 'telegram',
+      name: 'Telegram',
+      handle: '@Aadarsh_Aaryan',
+      href: 'https://t.me/Aadarsh_Aaryan',
     },
   ],
 }

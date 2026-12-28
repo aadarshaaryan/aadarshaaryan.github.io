@@ -49,3 +49,4 @@ Note: `llms.txt` is an optional discovery summary aligned with the portfolio's v
 - **Facebook**: https://www.facebook.com/aadarshdevstudio/
 - **X**: https://x.com/aadarshaaryan
 - **YouTube**: https://www.youtube.com/@CodeWithAadarshAaryan
+- **Fiverr**: https://www.fiverr.com/aadarshaaryan

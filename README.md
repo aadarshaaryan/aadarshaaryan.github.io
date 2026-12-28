@@ -231,6 +231,7 @@ The repository also includes ready-to-use configuration files for static hosts t
 - **GitHub:** [https://github.com/aadarshaaryan](https://github.com/aadarshaaryan)
 - **X:** [https://x.com/aadarshaaryan](https://x.com/aadarshaaryan)
 - **Youtube:** [https://www.youtube.com/@CodeWithAadarshAaryan](https://www.youtube.com/@CodeWithAadarshAaryan)
+- **Fiverr:** [https://www.fiverr.com/aadarshaaryan](https://www.fiverr.com/aadarshaaryan)
 
 ## License & Copyright
 

@@ -61,6 +61,12 @@ export const CONTACT_CONFIG = {
       handle: '@CodeWithAadarshAaryan',
       href: 'https://www.youtube.com/@CodeWithAadarshAaryan',
     },
+    {
+      id: 'fiverr',
+      name: 'Fiverr',
+      handle: 'aadarshaaryan',
+      href: 'https://www.fiverr.com/aadarshaaryan',
+    },
   ],
 }
 

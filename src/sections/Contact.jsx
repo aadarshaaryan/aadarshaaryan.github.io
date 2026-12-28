@@ -72,6 +72,16 @@ function SocialIcon({ id, className = '' }) {
           <polygon points="10 9 16 12 10 15 10 9" />
         </svg>
       )
+    case 'fiverr':
+      return (
+        <svg {...props}>
+          <circle cx="12" cy="12" r="9.5" />
+          <path d="M9.5 16.5v-5.5a2 2 0 0 1 2-2h1.5" />
+          <path d="M8.5 12h4" />
+          <path d="M15 12v4.5" />
+          <circle cx="15" cy="9.2" r="0.6" fill="currentColor" stroke="none" />
+        </svg>
+      )
     default:
       return <ExternalLink size={15} className={className} />
   }

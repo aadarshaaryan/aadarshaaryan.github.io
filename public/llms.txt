@@ -1,6 +1,6 @@
 # Aadarsh Aaryan
 
-> Computer Science and Engineering diploma student and developer based in Bihar, India, building web applications, backend systems, Android apps, and visual brand assets.
+> Computer Science and Engineering diploma student, developer, entrepreneur, and independent tech builder based in Bihar, India — building client software, backend systems, Android apps, visual brand assets, and independent products.
 
 Note: `llms.txt` is an optional discovery summary aligned with the portfolio's visible HTML content.
 
@@ -8,7 +8,7 @@ Note: `llms.txt` is an optional discovery summary aligned with the portfolio's v
 - **Name**: Aadarsh Aaryan
 - **Location**: Bihar, India
 - **Education**: Diploma in Computer Science & Engineering, Government Polytechnic Motihari (Expected completion: 2028; Semester 1 SGPA: 8.43, Semester 2 SGPA: 8.63)
-- **Interests**: Software development, AI-powered applications, backend engineering, web development, Android development, system design, and building technology products.
+- **Interests**: Software development, entrepreneurship, independent product building, AI-powered applications, backend engineering, web development, Android development, and system design.
 - **Canonical Portfolio**: https://aadarshaaryan.github.io/
 
 ## Experience & Certifications
@@ -24,7 +24,7 @@ Note: `llms.txt` is an optional discovery summary aligned with the portfolio's v
 - **Roinax Global** (Client Project — In Development): Client full-stack networking and opportunity platform built with Flask, SQLAlchemy, PostgreSQL, and Cloudinary, featuring authentication, email OTP verification, profile management, and certificate management. URL: https://roinax.onrender.com
 - **Unique Click By Sonam Singh** (Client Project — In Development): Wedding photography and 4K cinematography studio website for a Patna-based client (with a Motihari branch), built with HTML, CSS, vanilla JavaScript, Google Fonts, and Font Awesome for GitHub Pages across Home, About, Services, Portfolio, Journal, and Contact pages (some images and individual blog-post page pending).
 - **Afflux** (Deployed): Full-stack networking and opportunity platform built with Flask, SQLAlchemy, PostgreSQL, and Cloudinary, featuring authentication, email OTP, profile management, and certificate management. URL: https://afflux.onrender.com
-- **CerePanel** (In Development): Website monitoring and control platform currently under development to monitor uptime, SSL, DNS, performance, and SEO, with AI-powered capabilities planned.
+- **CerePanel** (Independent Product — In Development): Independent website monitoring and control product currently under development to monitor uptime, SSL, DNS, performance, and SEO, with AI-powered capabilities planned.
 - **The Brands Maker India** (Client Website): Client website development project built with HTML5, CSS3, and JavaScript. URL: https://thebrandsmakerindia.com
 - **Dino Game** (Built): Interactive browser-based JavaScript game.
 - **Personal 3D Portfolio**: Showcases personal experimentation with React, Three.js, React Three Fiber, and GSAP (demonstration of personal experimentation, not an offered client service).
@@ -48,4 +48,4 @@ Note: `llms.txt` is an optional discovery summary aligned with the portfolio's v
 - **Instagram**: https://www.instagram.com/aadarshdevstudio/
 - **Facebook**: https://www.facebook.com/aadarshdevstudio/
 - **X**: https://x.com/aadarshaaryan
-- **YouTube**: https://www.youtube.com/@AadarshAaryanDevelopmentStudio
+- **YouTube**: https://www.youtube.com/@CodeWithAadarshAaryan

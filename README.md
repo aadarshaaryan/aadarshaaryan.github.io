@@ -230,7 +230,7 @@ The repository also includes ready-to-use configuration files for static hosts t
 - **LinkedIn:** [https://www.linkedin.com/in/aadarsh-srivastava-329308415](https://www.linkedin.com/in/aadarsh-srivastava-329308415)
 - **GitHub:** [https://github.com/aadarshaaryan](https://github.com/aadarshaaryan)
 - **X:** [https://x.com/aadarshaaryan](https://x.com/aadarshaaryan)
-- **Youtube:** [https://www.youtube.com/@AadarshAaryanDevelopmentStudio](https://www.youtube.com/@AadarshAaryanDevelopmentStudio)
+- **Youtube:** [https://www.youtube.com/@CodeWithAadarshAaryan](https://www.youtube.com/@CodeWithAadarshAaryan)
 
 ## License & Copyright
 

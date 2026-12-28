@@ -180,7 +180,7 @@ function App() {
         >
           <div className="relative z-10 w-full md:w-[55%]">
             <p className="mb-4 text-[10px] tracking-[0.34em] text-neutral-400 sm:text-xs sm:tracking-[0.42em] md:mb-6 md:tracking-[0.5em]">
-              FULL-STACK DEVELOPER · SOFTWARE &amp; DESIGN · BIHAR, INDIA
+              INDEPENDENT DEVELOPER · ENTREPRENEUR · TECH BUILDER · BIHAR, INDIA
             </p>
 
             <h1 className="text-[2.65rem] font-semibold leading-[1.03] tracking-tight sm:text-6xl md:text-7xl md:leading-[1.05] lg:text-8xl">
@@ -190,8 +190,9 @@ function App() {
             </h1>
 
             <p className="mt-5 max-w-md text-sm leading-6 text-neutral-300 md:mt-7 md:text-base md:leading-7">
-              I build digital products, intelligent applications,
-              backend systems, and experiences that connect technology with creativity.
+              I build software for clients and independent products of my own —
+              combining backend engineering, product thinking, and practical problem-solving
+              to turn ideas into working tools.
             </p>
 
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4 md:mt-9">
@@ -279,18 +280,19 @@ function App() {
 
               <div className="flex flex-col justify-center">
                 <p className="text-base leading-7 text-neutral-200 sm:text-lg md:text-xl md:leading-8">
-                  I&apos;m Aadarsh Aaryan — a Computer Science and Engineering student
-                  based in Bihar, India, focused on software development, backend
-                  engineering, AI-powered applications, Android apps, system design,
+                  I&apos;m Aadarsh Aaryan — a Computer Science and Engineering student,
+                  developer, and entrepreneur based in Bihar, India. I focus on software
+                  development, backend engineering, AI-powered applications, Android apps,
                   and building practical technology products.
                 </p>
 
                 <p className="mt-5 text-sm leading-6 text-neutral-400 md:mt-6 md:leading-7">
-                  Alongside engineering systems, I offer visual brand services
-                  including 2D logo creation and 3D logo and motion design. This
-                  portfolio also serves as a personal learning space where I
-                  experiment as a beginner with React, Tailwind CSS, Three.js,
-                  React Three Fiber, GSAP, Blender, and Figma.
+                  Beyond client work, I work as an independent tech builder — exploring
+                  business ideas, solving real-world problems through software, and
+                  developing products of my own such as CerePanel. Alongside engineering,
+                  I offer 2D logo creation and 3D logo and motion design, and use this
+                  portfolio as a learning space where I experiment as a beginner with
+                  React, Tailwind CSS, Three.js, React Three Fiber, GSAP, Blender, and Figma.
                 </p>
 
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row">

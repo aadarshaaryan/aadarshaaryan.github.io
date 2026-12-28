@@ -501,7 +501,7 @@ function Contact({ selectedService, onServiceChange }) {
                 AADARSH AARYAN.
               </p>
               <p className="mt-1.5 text-xs text-neutral-400">
-                Developer · Creator · Builder · Bihar, India
+                Developer · Entrepreneur · Independent Tech Builder · Bihar, India
               </p>
             </div>
 

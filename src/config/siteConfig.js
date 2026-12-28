@@ -8,13 +8,13 @@ export const SITE_URL =
 export const SITE_OWNER = {
   name: 'Aadarsh Aaryan',
   displayName: 'AADARSH AARYAN.',
-  role: 'Full-Stack Developer · Software Developer & Designer',
+  role: 'Developer · Entrepreneur · Independent Tech Builder',
   location: 'Bihar, India',
   tagline:
-    "I'm Aadarsh Aaryan, a computer science student and developer in Bihar, India building web applications, backend systems, Android apps, and creative digital experiences.",
-  seoTitle: 'Aadarsh Aaryan | Full-Stack Developer, Software Developer & Designer',
+    "I'm Aadarsh Aaryan, a developer, entrepreneur, and independent tech builder in Bihar, India creating client software, backend systems, Android apps, and independent products.",
+  seoTitle: 'Aadarsh Aaryan | Developer, Entrepreneur & Independent Tech Builder',
   seoDescription:
-    "I'm Aadarsh Aaryan, a computer science student and developer building web applications, backend systems, Android apps, and creative digital experiences.",
+    "Aadarsh Aaryan is a developer, entrepreneur, and independent tech builder in Bihar, India creating web applications, backend systems, Android apps, and independent products like CerePanel.",
 }
 
 export const CONTACT_CONFIG = {
@@ -58,8 +58,8 @@ export const CONTACT_CONFIG = {
     {
       id: 'youtube',
       name: 'YouTube',
-      handle: '@AadarshAaryanDevelopmentStudio',
-      href: 'https://www.youtube.com/@AadarshAaryanDevelopmentStudio',
+      handle: '@CodeWithAadarshAaryan',
+      href: 'https://www.youtube.com/@CodeWithAadarshAaryan',
     },
   ],
 }
@@ -156,6 +156,7 @@ export const PROJECTS = [
   {
     number: '01',
     name: 'Roinax Global',
+    kind: 'client',
     category: 'CLIENT PROJECT · FULL-STACK PLATFORM',
     status: 'IN DEVELOPMENT',
     description:
@@ -168,6 +169,7 @@ export const PROJECTS = [
   {
     number: '02',
     name: 'Unique Click By Sonam Singh',
+    kind: 'client',
     category: 'CLIENT PROJECT · STUDIO WEBSITE',
     status: 'IN DEVELOPMENT',
     description:
@@ -192,10 +194,11 @@ export const PROJECTS = [
   {
     number: '04',
     name: 'CerePanel',
-    category: 'WEB APPLICATION · MONITORING',
+    kind: 'venture',
+    category: 'INDEPENDENT PRODUCT · MONITORING',
     status: 'IN DEVELOPMENT',
     description:
-      'A website monitoring and control platform currently under development, intended to help website owners monitor uptime, SSL, DNS, performance, and SEO, with AI-powered capabilities planned.',
+      'An independent website monitoring and control product I am building to help website owners monitor uptime, SSL, DNS, performance, and SEO, with AI-powered capabilities planned.',
     technologies: 'React · Node.js · PostgreSQL (In Development)',
     year: '2026',
     liveUrl: '',
@@ -204,6 +207,7 @@ export const PROJECTS = [
   {
     number: '05',
     name: 'The Brands Maker India',
+    kind: 'client',
     category: 'CLIENT PROJECT · WEBSITE',
     status: 'LIVE CLIENT WEBSITE',
     description:
@@ -232,7 +236,7 @@ export const QUICK_ANSWERS = [
   {
     question: 'Who is Aadarsh Aaryan?',
     answer:
-      'Aadarsh Aaryan is a Computer Science and Engineering diploma student at Government Polytechnic Motihari, Bihar, India (expected completion 2028) and a developer building web applications, backend systems, Android apps, and digital brand visuals.',
+      'Aadarsh Aaryan is a Computer Science and Engineering diploma student at Government Polytechnic Motihari, Bihar, India (expected completion 2028) — a developer, entrepreneur, and independent tech builder creating client software and his own digital products.',
   },
   {
     question: 'What services does Aadarsh Aaryan currently offer?',
@@ -242,7 +246,7 @@ export const QUICK_ANSWERS = [
   {
     question: 'What projects has Aadarsh Aaryan worked on?',
     answer:
-      'His projects include Afflux (deployed full-stack networking platform), Roinax Global and Unique Click By Sonam Singh (client websites in development), CerePanel (website monitoring platform in development), The Brands Maker India (client website), and Dino Game.',
+      'His work includes CerePanel (an independent website monitoring product in development), Afflux (deployed full-stack networking platform), client projects Roinax Global, Unique Click By Sonam Singh, and The Brands Maker India, and Dino Game.',
   },
   {
     question: 'How can someone contact Aadarsh Aaryan?',

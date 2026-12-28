@@ -109,11 +109,11 @@ function Projects() {
     >
       <div className="reveal mx-auto max-w-7xl">
         <p className="mb-6 text-[11px] tracking-[0.4em] text-neutral-400 md:mb-8 md:text-xs md:tracking-[0.5em]">
-          03 / SELECTED WORK
+          03 / PROJECTS &amp; VENTURES
         </p>
 
         <h2 className="mb-10 text-4xl font-semibold leading-[1.08] sm:text-5xl md:mb-16 md:text-7xl">
-          THINGS I&apos;VE <span className="text-neutral-500">BUILT.</span>
+          WORK &amp; <span className="text-neutral-500">VENTURES.</span>
         </h2>
 
         <div className="space-y-4 md:space-y-5">
@@ -136,6 +136,11 @@ function Projects() {
                   <p className="text-[10px] tracking-[0.28em] text-neutral-400 md:tracking-[0.3em]">
                     {project.category}
                   </p>
+                  {project.kind === 'venture' && (
+                    <span className="border border-[#42ff83]/45 bg-[#42ff83]/10 px-2 py-0.5 text-[9px] tracking-[0.22em] text-[#8dffb6]">
+                      OWN PRODUCT
+                    </span>
+                  )}
                   {project.status && (
                     <span className="border border-white/15 px-2 py-0.5 text-[9px] tracking-[0.22em] text-[#8dffb6]">
                       {project.status}

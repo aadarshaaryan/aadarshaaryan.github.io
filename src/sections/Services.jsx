@@ -527,14 +527,16 @@ function Services({ onSelectService }) {
                 <ArrowRight size={13} />
               </button>
 
-              <button
-                type="button"
-                onClick={handleSkipSection}
-                className="flex min-h-[44px] items-center gap-1.5 border border-[#42ff83]/40 bg-[#42ff83]/[0.05] px-4 py-2 text-[11px] tracking-widest text-[#8dffb6] uppercase transition hover:border-[#42ff83] hover:bg-[#42ff83]/15"
-              >
-                <span>Skip</span>
-                <ArrowDown size={13} />
-              </button>
+              {!isMobile && (
+                <button
+                  type="button"
+                  onClick={handleSkipSection}
+                  className="flex min-h-[44px] items-center gap-1.5 border border-[#42ff83]/40 bg-[#42ff83]/[0.05] px-4 py-2 text-[11px] tracking-widest text-[#8dffb6] uppercase transition hover:border-[#42ff83] hover:bg-[#42ff83]/15"
+                >
+                  <span>Skip</span>
+                  <ArrowDown size={13} />
+                </button>
+              )}
             </div>
           </div>
         </>
